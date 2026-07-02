@@ -1,0 +1,16 @@
+# Whitelist approach: ignore EVERYTHING by default, then re-include only the
+# files that are safe to publish. This is deliberate — the ~/.claude directory
+# holds credentials and session data, so we opt-in individual paths rather than
+# trying to blocklist every sensitive file.
+
+/*
+
+# --- Re-included: shareable config only ---
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/settings.json
+!/skills/
+
+# Never track machine-specific / secret-bearing settings, even if added later.
+settings.local.json
