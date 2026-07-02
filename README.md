@@ -32,7 +32,7 @@ a global `CLAUDE.md`, shared settings, and a set of reusable skills that live in
 ## Install on a new machine
 
 ```bash
-git clone https://github.com/NandhiniNatarajan1/<repo-name>.git ~/.claude
+git clone https://github.com/NandhiniNatarajan1/claude-code-setup.git ~/.claude
 ```
 
 Claude Code discovers everything under `~/.claude/` automatically.
