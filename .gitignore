@@ -11,6 +11,7 @@
 !/CLAUDE.md
 !/settings.json
 !/skills/
+!/agents/
 
 # Never track machine-specific / secret-bearing settings, even if added later.
 settings.local.json
